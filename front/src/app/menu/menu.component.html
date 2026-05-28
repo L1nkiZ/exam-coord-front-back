@@ -1,0 +1,6 @@
+<div>
+  <h1>Notre Carte</h1>
+  <div *ngFor="let item of items$ | async">
+    <p>{{ item.name }} — {{ item.price }} € (dispo : {{ item.quantity }})</p>
+  </div>
+</div>
